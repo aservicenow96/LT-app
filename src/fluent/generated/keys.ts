@@ -77,6 +77,22 @@ declare global {
                         table: 'sys_atf_step'
                         id: 'a82ebb1e39bf49b9adb1735e1e2384c6'
                     }
+                    cs_auto_populate_manager: {
+                        table: 'sys_script_client'
+                        id: 'db0f752912d444339514e287b224660a'
+                    }
+                    cs_calculate_days_end_date: {
+                        table: 'sys_script_client'
+                        id: 'f7f85251f2674b5d8916aebfd5ed5814'
+                    }
+                    cs_calculate_days_start_date: {
+                        table: 'sys_script_client'
+                        id: '9dd139ee05864749b0d4762e87b7b3e7'
+                    }
+                    cs_manager_fields_read_only: {
+                        table: 'sys_script_client'
+                        id: 'a512b937e0574324aa1eba415eb585ba'
+                    }
                     impersonate_employee_b: {
                         table: 'sys_atf_step'
                         id: '6fa94d56a30544cbbec53dfbf4c9e6a0'
