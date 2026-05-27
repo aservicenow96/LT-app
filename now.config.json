@@ -1,0 +1,6 @@
+{
+  "scope": "x_1371958_lt_app",
+  "scopeId": "01b466e23b0dc3101508f10f23e45ab4",
+  "name": "LT App",
+  "tsconfigPath": "./src/server/tsconfig.json"
+}
